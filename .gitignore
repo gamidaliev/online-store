@@ -1,0 +1,9 @@
+backend/venv/
+backend/app/__pycache__/
+backend/app/*/__pycache__/
+
+backend/app/db.sqlite3
+
+node_modules/
+dist/
+.parcel-cache/
